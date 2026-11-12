@@ -1,0 +1,52 @@
+/* =====================================================================
+   กังวานสิน V2 — TOKENS
+   สีและระยะทั้งหมดของเว็บอยู่ในไฟล์นี้ไฟล์เดียว แก้ที่นี่เปลี่ยนทั้งเว็บ
+   ===================================================================== */
+
+:root {
+  /* สีจากพาเลตที่ลูกค้าให้มา */
+  --white: #FFFFFF;
+  --mist: #F5F8FA;
+  --edge: #E9EEF2;
+  --sky: #BFDFF6;
+  --navy: #003E74;
+  --navy-deep: #002B52;
+  --ink: #111827;
+
+  /* บทบาทของสี */
+  --bg: var(--white);
+  --bg-alt: var(--mist);
+  --line: var(--edge);
+  --text: var(--ink);
+  --text-soft: #5B6B85;
+  --accent: var(--navy);
+  --on-accent: var(--white);
+
+  /* ตัวอักษร */
+  --font: "Pridi", "Noto Serif Thai", Georgia, serif;
+  --fs-display: clamp(2.5rem, 6vw, 4.5rem);
+  --fs-h2: clamp(1.75rem, 3.4vw, 2.75rem);
+  --fs-h3: clamp(1.15rem, 1.6vw, 1.4rem);
+  --fs-lead: clamp(1.05rem, 1.5vw, 1.25rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9rem;
+  --fs-label: 0.78rem;
+
+  /* ระยะ ยึดระบบ 8 จุด */
+  --s1: .5rem;
+  --s2: 1rem;
+  --s3: 1.5rem;
+  --s4: 2rem;
+  --s5: 3rem;
+  --s6: 4rem;
+  --s7: 6rem;
+  --section-y: clamp(5rem, 10vw, 10rem);
+  --container: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+
+  --radius: 4px;
+  --radius-lg: 12px;
+  --pill: 999px;
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  --header-h: 76px;
+}
