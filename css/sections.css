@@ -154,6 +154,12 @@ html { scroll-padding-top: 96px; }  /* เมนูติดบน ไม่ใ�
 }
 .sx-fact__suf { display: inline-block; }  /* + ช.ม. ตัน ขนาดเดียวกับตัวเลข ยืนบนเส้นฐานเดียวกัน */
 .sx-fact__cap { display: block; margin-top: .5rem; color: var(--text-soft); font-size: clamp(1rem, 1.3vw, 1.25rem); }
+/* ช่องที่ 3: โลโก้ GMP + น้ำแข็งโอเค แทนตัวเลข  สูงเท่าบรรทัดตัวเลข สีน้ำเงินเดียวกับตัวเลข (#003E74 ทำไว้ในไฟล์ภาพ) */
+.sx-fact__num--certs { align-items: center; gap: clamp(.7rem, 1.4vw, 1.5rem); height: calc(clamp(2.6rem, 5.6vw, 5.5rem) * 1.15); }
+.sx-fact__num--certs img { display: block; height: 100%; width: auto; }
+/* คำใต้โลโก้มาตรฐาน อยู่บรรทัดเดียว: ขยายเลยขอบช่องออกสองข้างได้ (ช่องข้างเคียงคำสั้น) จอแคบให้ตัดบรรทัดตามปกติ */
+.sx-fact__cap--one { white-space: nowrap; margin-inline: -3rem; }
+@media (max-width: 900px) { .sx-fact__cap--one { white-space: normal; margin-inline: 0; } }
 
 /* =========================== §PRODUCTS =========================== */
 /* พื้นขาวต่อจากแถบตัวเลขเลย ไม่มีพื้นสลับสี  การ์ดเรียบ ไม่มีกรอบ ตอนเมาส์ชี้ถึงมีกรอบเงาขึ้นมาพร้อมปุ่มสั่งสินค้า */

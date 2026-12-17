@@ -138,10 +138,10 @@ a { color: inherit; text-decoration: none; }
   color: var(--navy); opacity: .7;
   margin-bottom: clamp(.75rem, 1.6vw, 1.4rem);
 }
-/* ชื่อโรงงานตัวเล็กบางเหนือข้อความหลักของฉาก 1  ลอยอยู่เหนือกลุ่มข้อความ ไม่ดันข้อความหลักให้ขยับ */
+/* ชื่อโรงงานตัวเล็กบางใต้ข้อความหลักของฉาก 1  ลอยอยู่ใต้กลุ่มข้อความ ไม่ดันข้อความหลักให้ขยับ */
 .beat { position: relative; }
 .beat__eyebrow {
-  position: absolute; left: 0; right: 0; bottom: 100%; margin-bottom: .5rem;
+  position: absolute; left: 0; right: 0; top: 100%; margin-top: .75rem;
   display: flex; align-items: center; justify-content: center; gap: clamp(.75rem, 1.6vw, 1.25rem);
   font-size: clamp(1rem, 1.6vw, 1.4rem); font-weight: 400; letter-spacing: .2em; text-indent: .2em;
   color: var(--ink); white-space: nowrap;
@@ -170,6 +170,9 @@ a { color: inherit; text-decoration: none; }
 /* ระยะบรรทัดแยกตามฉาก  ฉาก 1-2 ชิด 1.2  ฉาก 3 ห่าง 1.5  ฉากอื่นใช้ค่ากลาง 1.35 */
 .beat:nth-child(-n+2) .beat__line { line-height: 1.2; }
 .beat:nth-child(3) .beat__line { line-height: 1.5; }
+
+/* ฉาก 2 รถออกจากโรงงาน  ยกข้อความขึ้นไปอยู่บนท้องฟ้า ไม่บังรถ */
+.beat:nth-child(2) { align-self: start; margin-top: max(96px, calc(19vh - 2.2em)); }
 
 /* ฉาก 1 ถึง 3 พื้นหลังรกกว่า ความกว้างเงา x1.4 ความเข้มสีขาว +60% (ซ้อนเงาซ้ำชั้นละสองรอบ เพราะความทึบต่อชั้นชนเพดานแล้ว) */
 .beat:nth-child(-n+3) .beat__line {

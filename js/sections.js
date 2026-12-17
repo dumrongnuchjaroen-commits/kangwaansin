@@ -641,11 +641,11 @@
 (function () {
   "use strict";
   var shade = document.createElement("div"); shade.className = "sx-zoomshade";
-  var pop = document.createElement("div"); pop.className = "sx-zoom"; pop.setAttribute("role", "dialog"); pop.setAttribute("aria-label", "รูปสินค้าขยาย");
+  var pop = document.createElement("div"); pop.className = "sx-zoom"; pop.setAttribute("role", "dialog"); pop.setAttribute("aria-label", "รูปน้ำแข็งขยาย");
   var big = document.createElement("img"); big.alt = ""; pop.appendChild(big);
   function mkNav(dir) {
     var b = document.createElement("button"); b.type = "button"; b.className = "sx-zoom__nav sx-zoom__nav--" + (dir < 0 ? "prev" : "next");
-    b.setAttribute("aria-label", dir < 0 ? "รูปก่อนหน้าของสินค้านี้" : "รูปถัดไปของสินค้านี้");
+    b.setAttribute("aria-label", dir < 0 ? "รูปก่อนหน้าของน้ำแข็งนี้" : "รูปถัดไปของน้ำแข็งนี้");
     b.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="' + (dir < 0 ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7") + '"/></svg>';
     b.addEventListener("click", function (e) { e.stopPropagation(); step(dir); });
     pop.appendChild(b); return b;
@@ -718,7 +718,7 @@
     var sp = document.createElement("span"); sp.className = "sx-slides__spacer"; sp.setAttribute("aria-hidden", "true");
     dots.insertBefore(sp, dots.firstChild);
     var btn = document.createElement("button"); btn.type = "button"; btn.className = "sx-zoombtn";
-    btn.setAttribute("aria-label", "ขยายรูปสินค้า"); btn.setAttribute("aria-expanded", "false"); btn.innerHTML = ICON;
+    btn.setAttribute("aria-label", "ขยายรูปน้ำแข็ง"); btn.setAttribute("aria-expanded", "false"); btn.innerHTML = ICON;
     dots.appendChild(btn);
     var nm = card.querySelector(".sx-card__name"); items.push({ box: box, btn: btn, name: nm ? nm.textContent : "" });
     var myIdx = items.length - 1;
